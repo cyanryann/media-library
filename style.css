@@ -1,0 +1,36 @@
+* {
+    border: 1px black solid;
+}
+nav {
+    display: flex;
+}
+nav > h1 {
+    flex-grow: 2;
+}
+.links {
+    flex-grow: 1;
+    display: flex;
+
+}
+h2 {
+    text-align: center;
+}
+form {
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+}
+#submit {
+    border-radius: 5px;
+    width: 100px;
+    height: 30px;
+}
+#submit:hover {
+    filter: brightness(.8);
+}
+#submit:active {
+    filter: brightness(1.1);
+}
+input {
+    margin-bottom: 10px;
+}
